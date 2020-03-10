@@ -4,11 +4,11 @@ We've gotten a lot of requests recently to make the current Nookbot process used
 
 > **Table of Contents**
 >
-> * [Creating a Discord Bot Account](#creating-discord-bot-acc)
-> * [Initial Software Setup](#initial-software-setup)
->   * [Git](#git-setup)
->   * [Node.js](#nodejs-setup)
->   * [Dependencies](#dependencies-setup)
-> * [Configuration](#configuration)
-> * [Hosting](#hosting)
-> * [FAQ](#faq)
+> * [Creating a Discord Bot Account](https://github.com/Nookbot/Nookbot/wiki/Creating-a-Discord-Bot-Account)
+> * [Initial Software Setup](https://github.com/Nookbot/Nookbot/wiki/Initial-Software-Setup)
+>   * [Git](https://github.com/Nookbot/Nookbot/wiki/Initial-Software-Setup#Git)
+>   * [Node.js](https://github.com/Nookbot/Nookbot/wiki/Initial-Software-Setup#Nodejs-Setup)
+>   * [Dependencies](https://github.com/Nookbot/Nookbot/wiki/Initial-Software-Setup#Dependencies-Setup)
+> * [Configuration](https://github.com/Nookbot/Nookbot/wiki/Configuration)
+> * [Hosting](https://github.com/Nookbot/Nookbot/wiki/Hosting)
+> * [FAQ](https://github.com/Nookbot/Nookbot/wiki/FAQ)
