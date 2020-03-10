@@ -7,10 +7,15 @@ Now’s where the real meat of everything is. There’s a lot of information her
   * [Linux](###linux)
   * [Mac OS X](###mac-os-x)
 * [Node.js](##nodejs)
-  * [Windows](###windowsmac-os-x)
+  * [Windows/Mac OS X](###windowsmac-os-x)
   * [Linux](###linux-1)
 * [Cloning the Bot](##cloning-the—bot)
 * [Dependencies](##dependencies)
+  * [Better-SQLite-Pool](###better-sqlite-pool)
+    * [Windows](####windows-1)
+    * [Linux](####linux-2)
+    * [Mac OS X](####mac-os-x-2)
+  * [Everything Else](###everything-else)
 
 Each section is integral in getting Nookbot up and running in your server, so make sure to read through everything!
 
@@ -87,3 +92,74 @@ This clones the entire repository and allows you to access and run our code loca
 And that’s literally it. You’ve successfully cloned our repository! Now though, you must install the dependencies required for it to actually run.
 
 ## Dependencies
+
+Now's the time to install everything the bot needs to run. This includes the discord.js library, the databases we use, and any other packages we've defined in the `package.json` file.
+
+First, you must navigate to the bot's directory through the command line. On **Windows**, if you've followed this page exactly, the bot will be in your **Users/(username)** folder. You can navigate to it using the following command, replace **(username)** with the name of your user folder:
+```
+cd C:\Users\(username)\Nookbot-master
+```
+
+You can, of course, move this to any location you wish. I'm sure you can figure out the location of the bot if you're on **Linux**.
+
+When you've navigated to the bot's directory, there are a few things that you must do, depending on your operating system. One of our dependencies requires a specific prerequisite to be built on the actual device so depending on your OS, there are different steps to accomplishing this.
+
+### Better-SQLite-Pool
+
+**Better-SQLite-Pool** as used in the **Enmap** package to allow for database persistency.
+
+#### Windows
+
+Windows is, of course, the operating system with the most steps attached so let's just get right down to it.
+
+> The following steps will install Windows Build Tools which take up **3GB** of storage so be sure to plan accordingly!
+
+You must open an **ADMINISTRATIVE** Powershell or Command Prompt and run the following command:
+```
+npm i -g --add-python-to-path --vs2015 --production windows-build-tools
+```
+
+> This might take some time so be ready to sit and wait as it downloads both Python and Windows Build Tools.
+
+After the installation and build are complete, close the window and reopen a new Command Prompt or Powershell and navigate to your bot directory. Run the following command to install better-sqlite-pool:
+```
+npm install better-sqlite-pool
+```
+
+Congrats! You've just done literally the most difficult part of this installation! You can skip to the other dependencies now!
+
+#### Linux
+
+Like everything on Linux, the installation of better-sqlite-pool is super simple. Just run the following command to install the essential build tools:
+```
+sudo apt-get install build-essential
+```
+
+And then run the next command in your bot's directory to install better-sqlite-pool:
+```
+npm install better-sqlite-pool
+```
+
+Congrats! You've just done literally the most difficult part of this installation (except it wasn't that hard because you know, it's Linux). You can skip to the other dependencies now!
+
+### Mac OS X
+
+To install the tools needed on Mac OS X, you must install [XCode](https://developer.apple.com/xcode/download/).
+
+Once installed, go to **Preferences** > **Downloads** > and install the **Command Line Tools**
+
+And then just run the following command in your bot's directory:
+```
+npm install better-sqlite-pool
+```
+
+### Everything Else
+
+Literally for everything else, just run the following command in your bot's directory:
+```
+npm install
+```
+
+This installed the rest of the packages defined in the `package.json` file.
+
+And that's it! you're done with software setup! Now's the time for the actual configuration of the bot.
