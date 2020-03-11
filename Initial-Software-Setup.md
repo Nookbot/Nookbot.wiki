@@ -2,20 +2,20 @@
 
 Now’s where the real meat of everything is. There’s a lot of information here so we’ve split it up into a few parts:
 
-* [Git](#git)
-  * [Windows](#windows)
-  * [Linux](#linux)
-  * [Mac OS X](#mac-os-x)
-* [Node.js](#nodejs)
-  * [Windows/Mac OS X](#windowsmac-os-x)
-  * [Linux](#linux-1)
-* [Cloning the Bot](#cloning-the-bot)
-* [Dependencies](#dependencies)
-  * [Better-SQLite-Pool](#better-sqlite-pool)
-    * [Windows](#windows-1)
-    * [Linux](#linux-2)
-    * [Mac OS X](#mac-os-x-1)
-  * [Everything Else](#everything-else)
+> * [Git](#git)
+>   * [Windows](#windows)
+>   * [Linux](#linux)
+>   * [Mac OS X](#mac-os-x)
+> * [Node.js](#nodejs)
+>   * [Windows/Mac OS X](#windowsmac-os-x)
+>   * [Linux](#linux-1)
+> * [Cloning the Bot](#cloning-the-bot)
+> * [Dependencies](#dependencies)
+>   * [Better-SQLite-Pool](#better-sqlite-pool)
+>     * [Windows](#windows-1)
+>     * [Linux](#linux-2)
+>     * [Mac OS X](#mac-os-x-1)
+>   * [Everything Else](#everything-else)
 
 Each section is integral in getting Nookbot up and running in your server, so make sure to read through everything!
 
