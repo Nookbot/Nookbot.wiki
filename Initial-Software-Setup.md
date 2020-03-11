@@ -97,7 +97,7 @@ Now's the time to install everything the bot needs to run. This includes the dis
 
 First, you must navigate to the bot's directory through the command line. On **Windows**, if you've followed this page exactly, the bot will be in your **Users/(username)** folder. You can navigate to it using the following command, replace **(username)** with the name of your user folder:
 ```
-cd C:\Users\(username)\Nookbot-master
+cd C:\Users\(username)\Nookbot
 ```
 
 You can, of course, move this to any location you wish. I'm sure you can figure out the location of the bot if you're on **Linux**.
