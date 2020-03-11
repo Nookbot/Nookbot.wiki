@@ -142,7 +142,7 @@ npm install better-sqlite-pool
 
 Congrats! You've just done literally the most difficult part of this installation (except it wasn't that hard because you know, it's Linux). You can skip to the other dependencies now!
 
-### Mac OS X
+#### Mac OS X
 
 To install the tools needed on Mac OS X, you must install [XCode](https://developer.apple.com/xcode/download/).
 
@@ -160,6 +160,6 @@ Literally for everything else, just run the following command in your bot's dire
 npm install
 ```
 
-This installed the rest of the packages defined in the `package.json` file.
+This installs the rest of the packages defined in the `package.json` file.
 
 And that's it! you're done with software setup! Now's the time for the actual configuration of the bot.
