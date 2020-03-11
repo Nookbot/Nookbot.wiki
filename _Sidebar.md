@@ -1,3 +1,4 @@
+* [Home](https://github.com/Nookbot/Nookbot/wiki/)
 * [Creating a Discord Bot Account](https://github.com/Nookbot/Nookbot/wiki/Creating-a-Discord-Bot-Account)
 * [Initial Software Setup](https://github.com/Nookbot/Nookbot/wiki/Initial-Software-Setup)
   * [Git](https://github.com/Nookbot/Nookbot/wiki/Initial-Software-Setup#Git)
