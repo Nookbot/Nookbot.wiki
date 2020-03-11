@@ -9,12 +9,12 @@ Now’s where the real meat of everything is. There’s a lot of information her
 * [Node.js](#nodejs)
   * [Windows/Mac OS X](#windowsmac-os-x)
   * [Linux](#linux-1)
-* [Cloning the Bot](#cloning-the—bot)
+* [Cloning the Bot](#cloning-the-bot)
 * [Dependencies](#dependencies)
   * [Better-SQLite-Pool](#better-sqlite-pool)
     * [Windows](#windows-1)
     * [Linux](#linux-2)
-    * [Mac OS X](#mac-os-x-2)
+    * [Mac OS X](#mac-os-x-1)
   * [Everything Else](#everything-else)
 
 Each section is integral in getting Nookbot up and running in your server, so make sure to read through everything!
