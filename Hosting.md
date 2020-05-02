@@ -10,7 +10,7 @@ Ok so now you probably want the bot to actually run, right? Well of course you d
 
 I'm going to assume you now have your VPS or Raspberry Pi set up with the required software and the bot loaded and configured. Now it's just time to run it. To start the bot, navigate to its directory and type the following command:
 ```
-node start index.js
+node index.js
 ```
 
 And BAM! You now have a functioning process of Nookbot! Congratulations!
