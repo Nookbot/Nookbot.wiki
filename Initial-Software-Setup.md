@@ -39,7 +39,7 @@ $ sudo apt-get install git
 ```
 
 ### Mac OS X
-Wow, what luck! Git comes pre installed with most modern versions of Mac OS X! If you are unsure if Git is installed though, run the following command:
+Wow, what luck! Git comes pre-installed with most modern versions of Mac OS X! If you are unsure if Git is installed though, run the following command:
 ```
 $ git --version
 ```
@@ -51,11 +51,13 @@ If you have Git, you can skip to the next step. If not, scroll back up to the Wi
 
 Node.js basically allows JavaScript code to be executed outside of a browser and is essential for any Discord bot using JS.
 
+> **IMPORTANT**: Discord.js v12 requires at least Node.js v12!
+
 ### Windows/Mac OS X
 
-First, head to the [Node.js Downloads Page](https://nodejs.org/en/download/) and download the the LTS version (currently v12) for your operating system.
+First, head to the [Node.js Downloads Page](https://nodejs.org/en/download/) and download the LTS version (currently v12) for your operating system.
 
-Run the installer and follow the on screen prompts.
+Run the installer and follow the on-screen prompts.
 
 Once finished, open the **Command Prompt** (Windows) or **Terminal** (Mac OS X) and run the following command to confirm successful installation:
 ```
@@ -95,7 +97,7 @@ And that’s literally it. You’ve successfully cloned our repository! Now thou
 
 Now's the time to install everything the bot needs to run. This includes the discord.js library, the databases we use, and any other packages we've defined in the `package.json` file.
 
-First, you must navigate to the bot's directory through the command line. On **Windows**, if you've followed this page exactly, the bot will be in your **Users/(username)** folder. You can navigate to it using the following command, replace **(username)** with the name of your user folder:
+First, you must navigate to the bot's directory through the command line. On **Windows**, if you've followed this page exactly, the bot will be in your **Users\\(username)** folder. You can navigate to it using the following command, replace **(username)** with the name of your user folder:
 ```
 cd C:\Users\(username)\Nookbot
 ```
@@ -162,4 +164,4 @@ npm install
 
 This installs the rest of the packages defined in the `package.json` file.
 
-And that's it! you're done with software setup! Now's the time for the actual configuration of the bot.
+And that's it! You're done with software setup! Now's the time for the actual configuration of the bot.
