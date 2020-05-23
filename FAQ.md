@@ -1,4 +1,4 @@
-#FAQ
+# FAQ
 
 Here are a few **Frequently Asked Questions!** If your question is not answered here, feel free to DM **Phoenix#0408** on the ACNH server!
 
