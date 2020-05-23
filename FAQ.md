@@ -28,7 +28,6 @@ You most likely do not have the necessary data from the **villagerDB** in order 
      const fixedData = data.split('\n');
 
      fixedData.forEach((vil) => {
-       client.villagerDB.delete(vil);
        client.villagerDB.set(vil.trim(), { adopters: [] });
      });
     } catch(e) {
