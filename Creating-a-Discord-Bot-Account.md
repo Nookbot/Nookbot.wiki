@@ -8,6 +8,8 @@ Head to the [Discord Developer's Applications Page](https://discordapp.com/devel
 
 Click on the sidebar and click **Bot**. Now click **Add Bot** and confirm.
 
+Now, a very **IMPORTANT STEP!** Be sure to **ENABLE** the **Presence Intent** and the **Server Members Intent**. These ensure your bot has access to important data from the Discord API.
+
 Congratulations! You've successfully created a Discord Bot, but it's useless without a home. Time to find it one!
 
 ## Inviting the Bot to Your Server
