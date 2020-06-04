@@ -11,7 +11,7 @@ Now’s where the real meat of everything is. There’s a lot of information her
 >   * [Linux](#linux-1)
 > * [Cloning the Bot](#cloning-the-bot)
 > * [Dependencies](#dependencies)
->   * [Better-SQLite-Pool](#better-sqlite-pool)
+>   * [Better-SQLite3](#better-sqlite3)
 >     * [Windows](#windows-1)
 >     * [Linux](#linux-2)
 >     * [Mac OS X](#mac-os-x-1)
@@ -106,9 +106,9 @@ You can, of course, move this to any location you wish. I'm sure you can figure 
 
 When you've navigated to the bot's directory, there are a few things that you must do, depending on your operating system. One of our dependencies requires a specific prerequisite to be built on the actual device so depending on your OS, there are different steps to accomplishing this.
 
-### Better-SQLite-Pool
+### Better-SQLite3
 
-**Better-SQLite-Pool** as used in the **Enmap** package to allow for database persistency.
+**Better-SQLite3** is used in the **Enmap** package to allow for database persistency.
 
 #### Windows
 
@@ -123,23 +123,23 @@ npm i -g --add-python-to-path --vs2015 --production windows-build-tools
 
 > This might take some time so be ready to sit and wait as it downloads both Python and Windows Build Tools.
 
-After the installation and build are complete, close the window and reopen a new Command Prompt or Powershell and navigate to your bot directory. Run the following command to install better-sqlite-pool:
+After the installation and build are complete, close the window and reopen a new Command Prompt or Powershell and navigate to your bot directory. Run the following command to install better-sqlite3:
 ```
-npm install better-sqlite-pool
+npm install better-sqlite3
 ```
 
 Congrats! You've just done literally the most difficult part of this installation! You can skip to the other dependencies now!
 
 #### Linux
 
-Like everything on Linux, the installation of better-sqlite-pool is super simple. Just run the following command to install the essential build tools:
+Like everything on Linux, the installation of better-sqlite3 is super simple. Just run the following command to install the essential build tools:
 ```
 sudo apt-get install build-essential
 ```
 
-And then run the next command in your bot's directory to install better-sqlite-pool:
+And then run the next command in your bot's directory to install better-sqlite3:
 ```
-npm install better-sqlite-pool
+npm install better-sqlite3
 ```
 
 Congrats! You've just done literally the most difficult part of this installation (except it wasn't that hard because you know, it's Linux). You can skip to the other dependencies now!
@@ -152,7 +152,7 @@ Once installed, go to **Preferences** > **Downloads** > and install the **Comman
 
 And then just run the following command in your bot's directory:
 ```
-npm install better-sqlite-pool
+npm install better-sqlite3
 ```
 
 ### Everything Else
