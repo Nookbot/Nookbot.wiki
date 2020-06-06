@@ -106,6 +106,8 @@ You can, of course, move this to any location you wish. I'm sure you can figure 
 
 When you've navigated to the bot's directory, there are a few things that you must do, depending on your operating system. One of our dependencies requires a specific prerequisite to be built on the actual device so depending on your OS, there are different steps to accomplishing this.
 
+> One very important thing to note though, **REMOVE THE `ref` MODULE FROM THE `dependencies` OBJECT IN THE `package.json` FILE!** `ref` was used as a workaround for a problem we ran into it that hasn't been replicated from what I've seen and has ended up causing issues for many. It's best to just remove this module from the file itself. 
+
 ### Better-SQLite3
 
 **Better-SQLite3** is used in the **Enmap** package to allow for database persistency.
