@@ -112,6 +112,8 @@ When you've navigated to the bot's directory, there are a few things that you mu
 
 **Better-SQLite3** is used in the **Enmap** package to allow for database persistency.
 
+> NOTE: better-sqlite3 has to be built on the device directly from sourse code so don’t freak out with everything happening in the terminal or if you think it gets stuck. It will take time. Patience is a virtue.
+
 #### Windows
 
 Windows is, of course, the operating system with the most steps attached so let's just get right down to it.
