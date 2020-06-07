@@ -13,3 +13,6 @@ We've gotten a lot of requests recently to make the current Nookbot process used
 > * [Configuration](https://github.com/Nookbot/Nookbot/wiki/Configuration)
 > * [Final Touches](https://github.com/Nookbot/Nookbot/wiki/Final-Touches)
 > * [FAQ](https://github.com/Nookbot/Nookbot/wiki/FAQ)
+
+
+<div align="right"><a href="https://github.com/Nookbot/Nookbot/wiki/Creating-a-Discord-Bot-Account">Creating a Discord Bot Account →</a></div>
