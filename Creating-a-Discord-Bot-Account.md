@@ -18,3 +18,6 @@ Congratulations! You've successfully created a Discord Bot, but it's useless wit
 In order to invite your bot to your server, you have to generate an OAuth2 link. This can be done by going to your application's page and clicking on **OAuth2** in the sidebar. Scroll down to **Scopes** and click the **bot** scope. This then generates a link to invite your bot to your server, with generic permissions of course. To edit which permissions are allowed to the bot on join, just scroll down and check the permissions you'd like.
 
 Now copy the link into your address bar and authorize the invite and boom, your bot is now in your server! Of course, it's offline and currently does absolutely nothing but we'll fix that real soon!
+
+
+<div align="left"><a href="https://github.com/Nookbot/Nookbot/wiki/Home">← Home</a></div><div align="right"><a href="https://github.com/Nookbot/Nookbot/wiki/Hosting">Hosting →</a></div>
