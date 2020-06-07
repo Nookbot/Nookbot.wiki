@@ -169,3 +169,6 @@ npm install
 This installs the rest of the packages defined in the `package.json` file.
 
 And that's it! You're done with software setup! Now's the time for the actual configuration of the bot.
+
+
+<div align="left"><a href="https://github.com/Nookbot/Nookbot/wiki/Hosting">← Hosting</a></div><div align="right"><a href="https://github.com/Nookbot/Nookbot/wiki/Configuration">Configuration →</a></div>
