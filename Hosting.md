@@ -8,4 +8,7 @@ Before doing any configuration or installation of the bot, you need to figure ou
 - **[OVH](https://ovh.com/)** - Starting at $3.35/month, 1 vCPU, 2GB RAM, 20GB Disk
 - **[HostMyServers](https://www.hostmyservers.fr/)** - Starting at 2.49€/month, 1 vCPU, 2GB RAM, 50GB Disk
 
-Alright, now if you have your hosting environment, you can move on to the installation process! 
+Alright, now if you have your hosting environment, you can move on to the installation process!
+
+
+<div align="left"><a href="https://github.com/Nookbot/Nookbot/wiki/Creating-a-Discord-Bot-Account">← Creating a Discord Bot Account</a></div><div align="right"><a href="https://github.com/Nookbot/Nookbot/wiki/Initial-Software-Setup">Initial Software Setup →</a></div>
