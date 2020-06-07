@@ -153,3 +153,6 @@ The properties below dictate who can run some high-level commands that are poten
 > **DO NOT CHANGE ANYTHING WITH THE `permLevels` ARRAY!**
 
 Alright, it seems you've completed the configuration of your very own process of Nookbot! Congrats!
+
+
+<div align="left"><a href="https://github.com/Nookbot/Nookbot/wiki/Initial-Software-Setup">← Initial Software Setup</a></div><div align="right"><a href="https://github.com/Nookbot/Nookbot/wiki/Final-Touches">Final Touches →</a></div>
