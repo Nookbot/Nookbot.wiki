@@ -1,0 +1,1 @@
+<div align="right"><a href="https://github.com/Nookbot/Nookbot/wiki/Creating-a-Discord-Bot-Account">Creating a Discord Bot Account →</a></div>
