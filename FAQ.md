@@ -18,7 +18,7 @@ Don't worry! Most errors upon startup are caused by either an outdated Node.js v
 
 You most likely do not have the necessary data from the **villagerDB** in order for the commands to function properly. Simply run this eval command in your server:
 
-> **NOTE:** You have to be of the correct permission level to run an eval command! The default is level 9: Admin!
+> **NOTE:** You have to be of the correct permission level to run an eval command! The default is level 9: Bot Admin!
 
     .eval 
     const fs = require('fs');
@@ -37,6 +37,6 @@ You most likely do not have the necessary data from the **villagerDB** in order 
 
 ## Why does the music command not work?
 
-You most likely do not have the necessary data for the **playlist** database. Don't worry though! You can easily fix this by running in your server `.music update`. This command can only be executed by `level 9: Admins` of the bot!
+You most likely do not have the necessary data for the **playlist** database. Don't worry though! You can easily fix this by running in your server `.music update`. This command can only be executed by `level 9: Bot Admins`!
 
 If it's still not working, check to make sure the `music` and `musicText` properties are correct in the `config.js` file!
